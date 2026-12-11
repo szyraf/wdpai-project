@@ -8,8 +8,6 @@ use PDO;
 use PDOException;
 use RuntimeException;
 
-require_once dirname(__DIR__) . '/config.php';
-
 final class Database
 {
     private string $username;
